@@ -1,23 +1,16 @@
-import logo from './logo.svg';
+import { Link, Outlet } from 'react-router-dom';
 import './App.css';
-
+import Counter from './Counter';
+import Todolist from './Todolist';
+import Countries from './Countries';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className='mybox'>
+  <h1>React JS Application by Karthik </h1>
+  <Link to="/Counter">Counter</Link>&nbsp;&nbsp;
+<Link to="/Todolist">Todolist</Link>&nbsp;&nbsp;
+<Link to="/Countries">Countries</Link>&nbsp;&nbsp;
+<Outlet></Outlet>
     </div>
   );
 }
